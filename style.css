@@ -1,7 +1,7 @@
 BODY{
     margin: 0px;
     padding: 0PX;
-    background-color: rgb(180, 155, 155);
+    background-color: rgb(212, 197, 197);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -41,7 +41,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
     color: black;
 
-    background-color:whitesmoke;
+    background-color:rgb(255, 243, 243);
     border: 4px solid black;
     border-radius: 15px;
 
