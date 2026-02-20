@@ -31,7 +31,9 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     display: flex;
     text-align: center;
     justify-content: space-around;
+    flex-wrap: wrap;
     padding: 6px;
+
 
 }
 
